@@ -15,7 +15,7 @@ Descrição: Para realizar sua ficha no Centro de Saúde, para que possa marcar 
 | RF01  | Cadastro do usuário| Nome, CPF, Data de nascimento, telefone | Cadastro efetuado com sucesso!| Sistema deve estar online| 
 | RF02| Agendamento de horário |Data, profissional, horário| Agendamento realizado com sucesso!| Médico deve estar disponível para atendimento | 
 | RF03 | Login | Usuário e senha | Login no sistema | O sistema deve estar online | 
-| RF04 | Login do profissional | Usuário e senha | Login no sistema | O sistema deve estar online| 
+
 
 
 **Levantamento de requisitos não funcionais** 
